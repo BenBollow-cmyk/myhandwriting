@@ -157,3 +157,5 @@ body[data-background="soft"] .nav-item:hover,body[data-background="soft"] .quick
 .practice-stage{position:relative;isolation:isolate}
 .practice-template{position:absolute;inset:0;z-index:0;display:grid;place-items:center;overflow:hidden;pointer-events:none;user-select:none;color:#d7dce5;opacity:.34;font:600 clamp(7rem,15vw,11rem)/1 var(--display);letter-spacing:-.06em;text-align:center}
 .practice-stage canvas{position:relative;z-index:1;background:transparent}
+
+#exportGoodNotes{white-space:nowrap}.editor-actions{flex-wrap:wrap;justify-content:flex-end}@media(max-width:760px){.editor-actions{width:100%;justify-content:stretch}.editor-actions button{flex:1 1 150px}}
